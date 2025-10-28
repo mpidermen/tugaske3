@@ -31,10 +31,10 @@ public class Transaction {
      * @param type   jenis transaksi
      * @param amount jumlah nominal transaksi
      */
-    public Transaction(String type, double amount) {
+    public Transaction(String type, LocalDate date, double amount) {
         this.type = type;
+        this.date = date;
         this.amount = amount;
-        //sini
     }
 
     /**
@@ -55,7 +55,9 @@ public class Transaction {
         return amount;
     }
 
-    //sini
+    public LocalDate getDate() {
+        return date;
+    }
 }
 
 

@@ -1,5 +1,5 @@
 package Tugas3;
-
+import java.time.LocalDate;
 /**
  * Kelas {@code Transaction} merepresentasikan satu transaksi keuangan sederhana.
  * Setiap transaksi memiliki tipe (misalnya "Deposit" atau "Withdraw")
@@ -23,6 +23,7 @@ public class Transaction {
      * Jumlah nominal transaksi.
      */
     private double amount;
+    private LocalDate date;
 
     /**
      * Konstruktor untuk membuat objek {@code Transaction} baru.
@@ -33,6 +34,7 @@ public class Transaction {
     public Transaction(String type, double amount) {
         this.type = type;
         this.amount = amount;
+        //sini
     }
 
     /**
@@ -52,6 +54,8 @@ public class Transaction {
     public double getAmount() {
         return amount;
     }
+
+    //sini
 }
 
 

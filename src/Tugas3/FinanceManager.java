@@ -56,7 +56,7 @@ public class FinanceManager {
     public void displayTransactions() {
         System.out.println("\n--- Daftar Transaksi ---");
         for (Transaction t : transactions) {
-            System.out.println(t.getType() + " : " + t.getAmount());
+            System.out.println("[" + t.getDate() + "] " + t.getType() + " : " + t.getAmount());
         }
     }
 
